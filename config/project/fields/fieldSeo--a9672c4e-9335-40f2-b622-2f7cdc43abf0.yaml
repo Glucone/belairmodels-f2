@@ -41,6 +41,6 @@ settings:
   titleSuffix: null
 tip: null
 translationKeyFormat: null
-translationMethod: none
+translationMethod: site
 type: ether\seo\fields\SeoField
 warning: null

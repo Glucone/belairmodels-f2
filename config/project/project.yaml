@@ -1,4 +1,4 @@
-dateModified: 1798104778
+dateModified: 1798535729
 email:
   fromEmail: $EMAIL_FROM_ADDRESS
   fromName: $EMAIL_FROM_NAME
@@ -61,7 +61,6 @@ meta:
     18f9cf08-107b-4e12-bd83-4093bb0f756b: 'Section toggles with text' # Section toggles with text
     22aba894-bad7-4077-bf1c-8672b8db4bff: Latitude # Latitude
     22d2a3db-4be4-488e-bb9e-c93d2b55a99a: 'Section icon cards' # Section icon cards
-    23d0e6ea-116b-4783-b981-f816d8b3f890: 'Belairmodels F2 EN' # Belairmodels F2 EN
     28b44547-5e68-4109-a275-68bce217a164: 'Content Block News' # Content Block News
     55f48e1f-be6c-457e-b940-c2eb1dceb966: Email # Email
     61d6588c-e4ff-43eb-aae8-b18e17a58669: 'Icon cards' # Icon cards
@@ -197,7 +196,8 @@ plugins:
       lockoutDuration: null
       loginPath: ''
       maxInvalidLogins: 10
-      password: BELvf487
+      password: RoCA741
+      shareAccessAcrossSites: '0'
       siteSettings:
         __assoc__:
           -
