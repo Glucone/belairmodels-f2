@@ -1,6 +1,6 @@
 <?php
 return [
-    'metaSiteTitle' => 'LBA/BML - F3A | Ligue Belge d’Aéromodélisme - ',
+    'metaSiteTitle' => 'LBA/BML - F2 | Ligue Belge d’Aéromodélisme - ',
     'Overview' => 'Présentation',
     'Where it happens' => 'Là où ça se passe',
     'Practical Information' => 'Informations pratiques',

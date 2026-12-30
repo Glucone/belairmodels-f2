@@ -1,6 +1,6 @@
 <?php
 return [
-    'metaSiteTitle' => 'LBA/BML - F3A | Belgische Modelluchtvaart Liga - ',
+    'metaSiteTitle' => 'LBA/BML - F2 | Belgische Modelluchtvaart Liga - ',
     'Overview' => 'Überblick',
     'Where it happens' => 'Hier findet es statt',
     'Practical Information' => 'Praktische Informationen',
