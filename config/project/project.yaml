@@ -1,4 +1,4 @@
-dateModified: 1798535729
+dateModified: 1798624116
 email:
   fromEmail: $EMAIL_FROM_ADDRESS
   fromName: $EMAIL_FROM_NAME
@@ -89,6 +89,7 @@ meta:
     894d946e-e008-44fc-8138-7134a36b3aa8: Country # Country
     930bc0b0-d1a5-4b3b-ab17-fab546a5ed8b: 'News thumbnail' # News thumbnail
     934bee7a-6257-4b27-b082-6d630fac2563: 'Quick navigation' # Quick navigation
+    955f50f9-e240-4665-bdec-a3a0d749023a: 'Section latest events' # Section latest events
     2845f992-efbd-420d-bf77-dd6b69d5a491: Zoom # Zoom
     2936e7bd-5cb8-4af2-aefd-58db54e9464d: Location # Location
     3592c03c-ec33-4abb-89e8-aae20571d1a9: 'Events list' # Events list

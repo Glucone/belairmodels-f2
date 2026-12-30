@@ -1,0 +1,162 @@
+allowLineBreaksInTitles: false
+color: null
+description: null
+fieldLayouts:
+  e9061ee0-0d29-4697-8579-9bd40e835e32:
+    cardThumbAlignment: end
+    tabs:
+      -
+        elementCondition: null
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            dateAdded: '2026-12-30T09:42:06+00:00'
+            disabled: false
+            elementCondition: null
+            id: null
+            inputType: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            required: true
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            uid: 31e3995f-15fd-4f4c-a42c-c3d3cda4ff6b
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-12-30T09:46:43+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 2e20e35c-1c65-48d3-aa0c-0af9a4286c4d # Plain text
+            handle: badge
+            instructions: null
+            label: Badge
+            oldFieldUid: 2e20e35c-1c65-48d3-aa0c-0af9a4286c4d # Plain text
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: ab100869-84ff-4ee8-9197-b7583c8ca672
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-12-30T09:46:43+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 2e20e35c-1c65-48d3-aa0c-0af9a4286c4d # Plain text
+            handle: heading
+            instructions: null
+            label: Heading
+            oldFieldUid: 2e20e35c-1c65-48d3-aa0c-0af9a4286c4d # Plain text
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 01cc8806-62c3-4355-89e7-c548b5d1bd93
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-12-30T09:46:43+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: ce1addef-afe8-4ba7-a396-72306fea5093 # Rich text light
+            handle: intro
+            instructions: null
+            label: Introduction
+            oldFieldUid: ce1addef-afe8-4ba7-a396-72306fea5093 # Rich text light
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: a0f1e4f7-273d-499e-bcc1-3758cf4fedab
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-12-30T09:46:43+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 723c72b2-12a3-4a8d-aa30-b0e65efeb05e # Link
+            handle: moreLink
+            instructions: null
+            label: 'More link'
+            oldFieldUid: 723c72b2-12a3-4a8d-aa30-b0e65efeb05e # Link
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 2cc9280e-58f1-4484-b11a-393af8222efe
+            userCondition: null
+            warning: null
+            width: 100
+        name: Contenu
+        uid: 8f35e0f5-72db-462b-af6e-eb673b2ed733
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: '2026-12-30T09:46:43+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 7a2366d4-5aa7-4bc7-bc8e-e8295330a7a3 # Section padding
+            handle: sectionPadding
+            instructions: null
+            label: 'Section padding'
+            oldFieldUid: 7a2366d4-5aa7-4bc7-bc8e-e8295330a7a3 # Section padding
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 0e4b6e88-478e-4eb2-85d7-e97d5eec5e5f
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: '2026-12-30T09:46:43+00:00'
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 87b56bd4-39f6-4323-940c-20ca89677382 # Section bg color
+            handle: sectionBgColor
+            instructions: null
+            label: 'Section bg color'
+            oldFieldUid: 87b56bd4-39f6-4323-940c-20ca89677382 # Section bg color
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: f8c80dac-4c7b-4136-a259-14b74fe4f8d8
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'More settings'
+        uid: ebd5beb4-c3a6-4d51-8e03-0e13c0597fff
+        userCondition: null
+    thumbFieldKey: null
+handle: sectionlatestevents
+hasTitleField: true
+icon: calendar-days
+name: 'Section latest events'
+showSlugField: true
+showStatusField: true
+slugTranslationKeyFormat: null
+slugTranslationMethod: site
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+uiLabelFormat: '{title}'

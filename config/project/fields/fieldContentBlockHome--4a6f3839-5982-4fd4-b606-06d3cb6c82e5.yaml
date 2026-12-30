@@ -60,6 +60,14 @@ settings:
       __assoc__:
         -
           - uid
+          - 955f50f9-e240-4665-bdec-a3a0d749023a # Section latest events
+        -
+          - group
+          - Général
+    -
+      __assoc__:
+        -
+          - uid
           - 7a53bd24-1714-4eef-aa51-751ad445866e # Section cards
         -
           - group
@@ -117,22 +125,6 @@ settings:
         -
           - uid
           - 2bd81397-8c6b-4ecc-8df9-ab3d516ad4c3 # Section call to action
-        -
-          - group
-          - Général
-    -
-      __assoc__:
-        -
-          - uid
-          - 9cd18a3b-1d3a-4663-924b-78c5371d8429
-        -
-          - group
-          - Général
-    -
-      __assoc__:
-        -
-          - uid
-          - 36a56c55-0b57-4417-a98e-a8713c223cb3
         -
           - group
           - Général
