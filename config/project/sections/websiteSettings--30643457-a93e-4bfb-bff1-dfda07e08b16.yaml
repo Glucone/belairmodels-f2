@@ -19,11 +19,6 @@ siteSettings:
     hasUrls: false
     template: null
     uriFormat: null
-  23d0e6ea-116b-4783-b981-f816d8b3f890: # Belairmodels F2 EN
-    enabledByDefault: true
-    hasUrls: false
-    template: null
-    uriFormat: null
   83df478a-7d0e-445b-846b-86e3894ff9b4: # Belairmodels F2 NL
     enabledByDefault: true
     hasUrls: false

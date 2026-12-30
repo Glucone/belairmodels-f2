@@ -1,0 +1,110 @@
+{# Map padding values to Bootstrap classes #}
+{% set paddingClass =
+    block.sectionPadding == 'noPadding' ? 'pt-0 pb-0' :
+    (block.sectionPadding == 'largePadding' ? 'pt-5 pb-4' :
+    (block.sectionPadding == 'topPage' ? 'pt-toppage pb-2' :
+    (block.sectionPadding == 'bottomPage' ? 'pt-0 pb-2' :
+    'pt-3 pb-2')))
+%}
+
+{# Inline style for background color if set #}
+{% set bgStyle = block.sectionBgColor is not empty ? 'style="background-color:' ~ block.sectionBgColor ~ ';"' : '' %}
+
+{# Default badge classes #}
+{% set badgeBg = "bg-solitude-blue text-base-color" %}
+
+{# Override if section background color is #eef2fc #}
+{% if block.sectionBgColor == "#eef2fc" %}
+    {% set badgeBg = "bg-base-color text-white" %}
+{% endif %}
+
+<!-- start section -- {{ block.type.handle }} -- {{ block.title }} -->
+{# Fetch the 4 latest events entries ordered by dateStart desc #}
+{# exclude current entry if we are on a events detail page #}
+{% set currentId = entry is defined ? entry.id : null %}
+
+{% set now = "now"|date('Y-m-d H:i:s', 'Europe/Brussels') %}
+
+{% set latestEvents = craft.entries()
+    .section('events')
+    .where(['>=', 'dateEnd', now])
+    .orderBy('dateStart DESC')
+    .limit(4)
+    .id(currentId ? ['not', currentId] : null)
+    .all()
+%}
+
+<section class="position-relative overflow-hidden {{ paddingClass }}" {{ bgStyle|raw }}>
+    <div class="separator-line-9px position-absolute top-0px right-0px" data-bottom-top="width: 15%" data-center-top="width: 50%;"></div>
+    <div class="container">
+        <div class="row align-items-center justify-content-center text-center text-lg-start mb-6">
+
+            {% if block.badge %}
+                <div class="eyebrow">
+                    {{ block.badge }}
+                </div>
+            {% endif %}
+
+            {# Display heading only if it's not empty #}
+            {% if block.heading is not empty %}
+                <div class="col-xl-6 col-lg-7 col-md-9 md-mb-30px sm-mb-20px">
+                    <h3 class="alt-font fw-600 text-dark-gray m-0 ls-minus-2px"
+                        data-anime='{ "el": "lines", "translateY": [15, 0], "opacity": [0,1], "duration": 600, "delay": 0, "staggervalue": 300, "easing": "easeOutQuad" }'>
+                        {{ block.heading }}
+                    </h3>
+                </div>
+            {% endif %}
+
+            {# Display intro only if it's not empty #}
+            {% if block.intro is not empty %}
+                <div class="col-xl-5 offset-xl-1 col-lg-5 col-md-9 last-paragraph-no-margin">
+                    <p class="w-90 lg-w-100"
+                       data-anime='{ "el": "lines", "translateY": [15, 0], "opacity": [0,1], "duration": 600, "delay": 0, "staggervalue": 300, "easing": "easeOutQuad" }'>
+                        {{ block.intro }}
+                    </p>
+                </div>
+            {% endif %}
+        </div>
+        <div class="row">
+            <div class="col-12 px-md-0">
+                <ul class="blog-date blog-wrapper grid-loading grid grid-3col xl-grid-3col lg-grid-3col md-grid-2col sm-grid-2col xs-grid-1col gutter-extra-large" data-anime='{ "el": "childs", "translateY": [50, 0], "opacity": [0,1], "duration": 600, "delay": 0, "staggervalue": 300, "easing": "easeOutQuad" }'>
+                    <li class="grid-sizer"></li>
+
+                    {# Loop through latest events #}
+                    {% for eventItem in latestEvents %}
+                        <!-- start blog item -->
+                        <li class="grid-item">
+                            <div class="feature-box border-radius-bottom-10px feature-box-left-icon bg-white box-shadow-extra-large box-shadow-extra-large-hover p-11 last-paragraph-no-margin">
+                                <div class="feature-box-icon">
+                                    <time class="text-center post-date border-radius-3px bg-dark-gray text-white text-uppercase fw-500 d-inline-block">
+                                        {% set startDate = eventItem.dateStart %}
+                                        <span class="date d-block fs-30 lh-28">
+                                            {{ startDate|date('d', locale=craft.app.language) }}
+                                        </span>
+                                        <span class="month d-block lh-24">
+                                            {{ startDate|date('M', locale=craft.app.language) }}
+                                        </span>
+                                    </time>
+                                </div>
+                                <div class="feature-box-content">
+                                    <a href="{{ eventItem.url }}" class="card-title text-dark-gray text-dark-gray-hover mb-10px fs-18 lh-28 fw-600 d-block">{{ eventItem.title }}</a>
+                                    <p>{{ eventItem.excerpt ?? eventItem.text|striptags|truncate(100) }}</p>
+                                </div>
+                            </div>
+                        </li>
+                        <!-- end blog item -->
+                    {% endfor %}
+                </ul>
+            </div>
+        </div>
+
+        {% if block.moreLink %}
+            <a href="{{ block.moreLink.url }}" target="{{ block.moreLink.target }}" class="more-link">
+                {{ block.moreLink.label }}
+                <span class="link-arrow">↗</span>
+            </a>
+        {% endif %}
+
+    </div>
+</section>
+<!-- end section -- {{ block.type.handle }} -- {{ block.title }} -->

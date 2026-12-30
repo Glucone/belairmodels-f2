@@ -19,11 +19,6 @@ siteSettings:
     hasUrls: true
     template: competition-sections/_entry.twig
     uriFormat: 'competition-sections/{slug}'
-  23d0e6ea-116b-4783-b981-f816d8b3f890: # Belairmodels F2 EN
-    enabledByDefault: true
-    hasUrls: true
-    template: competition-sections/_entry.twig
-    uriFormat: 'competition-sections/{slug}'
   83df478a-7d0e-445b-846b-86e3894ff9b4: # Belairmodels F2 NL
     enabledByDefault: true
     hasUrls: true

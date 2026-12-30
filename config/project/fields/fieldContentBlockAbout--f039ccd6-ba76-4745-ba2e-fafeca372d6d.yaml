@@ -52,6 +52,14 @@ settings:
       __assoc__:
         -
           - uid
+          - 955f50f9-e240-4665-bdec-a3a0d749023a # Section latest events
+        -
+          - group
+          - General
+    -
+      __assoc__:
+        -
+          - uid
           - 7a53bd24-1714-4eef-aa51-751ad445866e # Section cards
         -
           - group
@@ -117,14 +125,6 @@ settings:
         -
           - uid
           - f66b4a11-28cb-47a6-a79a-25bf23ed8d51 # Section double embed
-        -
-          - group
-          - General
-    -
-      __assoc__:
-        -
-          - uid
-          - 36a56c55-0b57-4417-a98e-a8713c223cb3
         -
           - group
           - General
